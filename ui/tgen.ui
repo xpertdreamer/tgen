@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Created with Cambalache 1.2.0 -->
+<interface>
+  <!-- interface-name tgen.ui -->
+  <requires lib="gtk" version="4.18"/>
+  <requires lib="gtksourceview" version="5.0"/>
+  <object class="GtkApplicationWindow" id="application_window">
+    <property name="default-height">600</property>
+    <property name="default-width">800</property>
+    <child>
+      <object class="GtkBox">
+        <property name="baseline-position">top</property>
+        <child>
+          <object class="GtkGrid">
+            <property name="margin-bottom">10</property>
+            <property name="margin-start">10</property>
+            <property name="margin-top">10</property>
+            <property name="row-spacing">10</property>
+            <child>
+              <object class="GtkBox">
+                <property name="orientation">vertical</property>
+                <child>
+                  <object class="GtkButton" id="export_button">
+                    <property name="label">Export</property>
+                  </object>
+                </child>
+                <layout>
+                  <property name="column">0</property>
+                  <property name="row">0</property>
+                </layout>
+              </object>
+            </child>
+            <child>
+              <object class="GtkBox">
+                <property name="orientation">vertical</property>
+                <property name="spacing">10</property>
+                <property name="valign">end</property>
+                <property name="vexpand">True</property>
+                <child>
+                  <object class="GtkSeparator"/>
+                </child>
+                <child>
+                  <object class="GtkLabel">
+                    <property name="label">Syntax Check</property>
+                  </object>
+                </child>
+                <child>
+                  <object class="GtkSwitch" id="check_toggle">
+                    <property name="halign">center</property>
+                  </object>
+                </child>
+                <layout>
+                  <property name="column">0</property>
+                  <property name="row">1</property>
+                </layout>
+              </object>
+            </child>
+          </object>
+        </child>
+        <child>
+          <object class="GtkGrid">
+            <property name="margin-bottom">10</property>
+            <child>
+              <object class="GtkScrolledWindow">
+                <property name="hexpand">True</property>
+                <property name="margin-bottom">10</property>
+                <property name="margin-end">10</property>
+                <property name="margin-start">10</property>
+                <property name="margin-top">10</property>
+                <property name="vexpand">True</property>
+                <child>
+                  <object class="GtkTextView" id="textview">
+                    <property name="left-margin">10</property>
+                    <property name="monospace">True</property>
+                    <property name="pixels-above-lines">5</property>
+                    <property name="right-margin">5</property>
+                    <style>
+                      <class name="code-editor"/>
+                    </style>
+                  </object>
+                </child>
+                <layout>
+                  <property name="column">0</property>
+                  <property name="row">0</property>
+                </layout>
+              </object>
+            </child>
+            <child>
+              <object class="GtkLabel" id="status_bar">
+                <property name="label">None</property>
+                <style>
+                  <class name="status-bar"/>
+                </style>
+                <layout>
+                  <property name="column">0</property>
+                  <property name="column-span">1</property>
+                  <property name="row">1</property>
+                  <property name="row-span">1</property>
+                </layout>
+              </object>
+            </child>
+          </object>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>

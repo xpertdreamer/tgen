@@ -1,0 +1,9 @@
+textview.code-editor {
+    font-family: "Iosevka", monospace;
+    font-size: 25px;
+}
+
+label.status-bar {
+    font-family: "Iosevka", monospace;
+    font-size: 18px;
+}
