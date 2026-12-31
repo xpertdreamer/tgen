@@ -21,6 +21,9 @@ typedef struct {
 typedef struct {
     a_block* begin;
     a_block* end;
+    // TODO: function pointers
 } a_arena;
+
+
 
 #endif
