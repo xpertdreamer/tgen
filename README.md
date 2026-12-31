@@ -1,3 +1,8 @@
+# Note
+
+I just realized that I picked JSON for `pgen` in the first place because it's easy to write, and building a custom DSL for this makes zero sense.
+
+
 # tgen
 
 Template generator compatible with pgen
