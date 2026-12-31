@@ -3,6 +3,8 @@
 
 #include <stddef.h>
 
+// Do I need arena at all? Instead, I can use queue or stack instead
+
 // arena consists of many blocks, like:
 // [aaaaa][11][bb][32123]
 //
